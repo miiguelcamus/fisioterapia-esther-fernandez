@@ -56,6 +56,34 @@
     addEventListener('resize',hsMueve); hsMueve();
   }
 
+  // manifiesto: palabras que se encienden con el scroll
+  var mani=$('[data-mani]');
+  if(mani){
+    var ws=$$('span',mani), mt=false;
+    function maniMueve(){mt=false;var r=mani.getBoundingClientRect(),tot=mani.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/tot));
+      var on=Math.round(p*1.15*ws.length);ws.forEach(function(w,i){w.classList.toggle('on',i<on)})}
+    addEventListener('scroll',function(){if(!mt){mt=true;requestAnimationFrame(maniMueve)}},{passive:true});maniMueve();
+  }
+
+  // escena flotante de tratamientos
+  var esc=$('[data-escena]');
+  if(esc){
+    var datos=JSON.parse($('#trat-datos').textContent), fl=$$('.flota',esc), et=$('[data-esc-t]'), ed=$('[data-esc-d]'), en=$('[data-esc-n]'), pu=$$('.esc-puntos i',esc), cur=-1, et2=false;
+    esc.style.setProperty('--n',datos.length);
+    var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function escMueve(){et2=false;
+      var r=esc.getBoundingClientRect(),tot=esc.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/tot));
+      var idx=Math.min(datos.length-1,Math.floor(p*datos.length));
+      if(idx!==cur){cur=idx;pu.forEach(function(x,i){x.classList.toggle('on',i===idx)});en.textContent='0'+(idx+1);
+        et.classList.add('cambia');ed.classList.add('cambia');
+        setTimeout(function(){et.textContent=datos[idx][0];ed.textContent=datos[idx][1];et.classList.remove('cambia');ed.classList.remove('cambia')},260)}
+      if(red)return;
+      fl.forEach(function(f,i){var v=+f.dataset.v,y=(0.5-p)*v*60,rx=(p-.5)*18*(i%2?1:-1),ry=(p-.5)*24*(i%3?-1:1);
+        f.style.transform='translate3d(0,'+y.toFixed(1)+'vh,0) rotateX('+rx.toFixed(1)+'deg) rotateY('+ry.toFixed(1)+'deg) rotate(var(--r))'});
+    }
+    addEventListener('scroll',function(){if(!et2){et2=true;requestAnimationFrame(escMueve)}},{passive:true});escMueve();
+  }
+
   // cifras que cuentan
   var cs=$$('[data-cuenta]');
   if(cs.length&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
