@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<script>(function(){try{var V='11';fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){t=t.trim();if(t&&t!==V&&!sessionStorage.getItem('efv'+t)){sessionStorage.setItem('efv'+t,'1');fetch(location.href,{cache:'reload'}).then(function(){location.reload()})}}).catch(function(){})}catch(e){}})()</script>
+<script>(function(){try{var V='12';fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){t=t.trim();if(t&&t!==V&&!sessionStorage.getItem('efv'+t)){sessionStorage.setItem('efv'+t,'1');fetch(location.href,{cache:'reload'}).then(function(){location.reload()})}}).catch(function(){})}catch(e){}})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pedir cita · Clínica Esther Fernández</title>
 <meta name="description" content="Pide cita en la Clínica Esther Fernández. Elige servicio y franja y te confirmamos por WhatsApp.">
@@ -12,15 +12,15 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="styles.css?v=12">
 </head>
 <body data-page="cita.html">
 <a class="saltar" href="#main">Saltar al contenido</a>
 <header class="cab">
   <div class="cab-in">
-    <a class="marca" href="./?v=11" aria-label="Clínica Esther Fernández, inicio"><img src="img/logo-96.png" srcset="img/logo-96.png 1x, img/logo-192.png 2x" alt="" width="46" height="46"><span><b>Esther Fernández</b><small>Clínica de fisioterapia</small></span></a>
+    <a class="marca" href="./?v=12" aria-label="Clínica Esther Fernández, inicio"><img src="img/logo-96.png" srcset="img/logo-96.png 1x, img/logo-192.png 2x" alt="" width="46" height="46"><span><b>Esther Fernández</b><small>Clínica de fisioterapia</small></span></a>
     <button class="burger" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menú</span></button>
-    <nav id="menu" class="menu"><a href="./?v=11">Inicio</a><a href="fisioterapia.html?v=11">Fisioterapia</a><a href="clases.html?v=11">Pilates y yoga</a><a href="clinica.html?v=11">La clínica</a><a class="btn btn-oro menu-cita" href="cita.html?v=11" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Pedir cita</span></a></nav>
+    <nav id="menu" class="menu"><a href="./?v=12">Inicio</a><a href="fisioterapia.html?v=12">Fisioterapia</a><a href="clases.html?v=12">Pilates y yoga</a><a href="clinica.html?v=12">La clínica</a><a class="btn btn-oro menu-cita" href="cita.html?v=12" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Pedir cita</span></a></nav>
   </div>
 </header>
 <main id="main">
@@ -61,23 +61,32 @@
       </fieldset>
     </form>
     <aside class="tarjeta" aria-label="Resumen de tu cita">
-      <div class="tk2">
-        <div class="tk2-top">
-          <div class="tk2-h"><img src="img/logo-96.png" alt="" width="40" height="40"><div><p class="tk2-n">Esther Fernández</p><p class="tk2-s">Clínica de fisioterapia</p></div></div>
-          <p class="tk2-k">Solicitud de cita</p>
-          <div class="tk2-fecha">
-            <div class="tk2-dia"><span data-r="mes">Mes</span><b data-r="num">--</b><span data-r="sem">Elige día</span></div>
-            <div class="tk2-que"><small>Servicio</small><p data-r="servicio">—</p><span class="tk2-franja" data-r="franja">Mañana</span></div>
-          </div>
-          <dl class="tk2-d">
-            <div><dt>Motivo</dt><dd data-r="motivo">—</dd></div>
-            <div><dt>A nombre de</dt><dd data-r="nombre">—</dd></div>
-          </dl>
-        </div>
-        <div class="tk2-corte" aria-hidden="true"></div>
-        <div class="tk2-pie">
-          <div><small>Dónde</small><p>C/ Fray Juan Cobo, 22<br>Alcázar de San Juan</p></div>
-          <span class="tk2-sello" aria-hidden="true"><img src="img/logo-96.png" alt=""></span>
+      <div class="rec">
+        <div class="rec-papel">
+          <img class="rec-logo" src="img/logo-96.png" alt="" width="54" height="54">
+          <p class="rec-c rec-n">CLÍNICA ESTHER FERNÁNDEZ</p>
+          <p class="rec-c">Fisioterapia · Pilates · Yoga</p>
+          <p class="rec-c">C/ Fray Juan Cobo, 22<br>13600 Alcázar de San Juan<br>Tel. 647 66 78 80</p>
+          <p class="rec-sep"></p>
+          <p class="rec-c rec-t">SOLICITUD DE CITA</p>
+          <p class="rec-l"><span>Fecha</span><span data-r="ahora">--</span></p>
+          <p class="rec-sep"></p>
+          <p class="rec-l rec-b"><span>Servicio</span></p>
+          <p class="rec-v" data-r="servicio">—</p>
+          <p class="rec-l"><span>Motivo</span><span data-r="motivo">—</span></p>
+          <p class="rec-l"><span>Día</span><span data-r="dia">Sin elegir</span></p>
+          <p class="rec-l"><span>Franja</span><span data-r="franja">—</span></p>
+          <p class="rec-sep"></p>
+          <p class="rec-l"><span>Nombre</span><span data-r="nombre">—</span></p>
+          <p class="rec-l"><span>Teléfono</span><span data-r="tel">—</span></p>
+          <p class="rec-sep rec-doble"></p>
+          <p class="rec-l rec-tot"><span>A PAGAR EN LA WEB</span><span>0,00 €</span></p>
+          <p class="rec-c rec-peq">La sesión se paga en la clínica</p>
+          <p class="rec-sep"></p>
+          <p class="rec-c rec-t">* PENDIENTE DE CONFIRMAR *</p>
+          <p class="rec-c rec-peq">Te confirmamos la hora por WhatsApp</p>
+          <div class="rec-barras" aria-hidden="true"></div>
+          <p class="rec-c rec-n">¡GRACIAS!</p>
         </div>
       </div>
       <p class="tj-err" data-err role="alert" hidden></p>
@@ -92,7 +101,7 @@
   <div class="cont">
     <div class="pie-top">
       <p class="pie-lema" data-subraya>En buenas manos</p>
-      <a class="btn btn-oro" href="cita.html?v=11"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Pedir cita</span></a>
+      <a class="btn btn-oro" href="cita.html?v=12"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Pedir cita</span></a>
     </div>
     <div class="pie-g">
       <div><img class="pie-logo" src="img/logo-192.png" alt="" width="64" height="64"><p>Clínica de fisioterapia, pilates y yoga en Alcázar de San Juan.</p></div>
@@ -103,6 +112,6 @@
     <p class="pie-nota">Web de muestra · Las citas se confirman por WhatsApp o por teléfono y se pagan en la clínica.</p>
   </div>
 </footer>
-<script src="app.js?v=11" defer></script>
+<script src="app.js?v=12" defer></script>
 </body>
 </html>

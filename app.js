@@ -153,11 +153,13 @@
       if(d&&d.getDay()===5){tarde.disabled=true;if(tarde.checked){$('input[name=franja]',f).checked=true}}else tarde.disabled=false;
       $('[data-r=servicio]').textContent=serv;
       $('[data-r=motivo]').textContent=esFisio&&mot.length?mot.join(', '):'—';
-      var rd=$('[data-r=dia]'); if(rd) rd.textContent=d?d.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'}):'Sin elegir';
+      var rd=$('[data-r=dia]'); if(rd) rd.textContent=d?d.toLocaleDateString('es-ES',{weekday:'short',day:'2-digit',month:'2-digit',year:'numeric'}):'Sin elegir';
       var rn=$('[data-r=num]');
       if(rn){rn.textContent=d?d.getDate():'--';$('[data-r=mes]').textContent=d?d.toLocaleDateString('es-ES',{month:'long'}):'Mes';$('[data-r=sem]').textContent=d?d.toLocaleDateString('es-ES',{weekday:'long'}):'Elige día';}
       $('[data-r=franja]').textContent=$('input[name=franja]:checked',f).value.split(' (')[0];
       $('[data-r=nombre]').textContent=f.nombre.value.trim()||'—';
+      var rt=$('[data-r=tel]'); if(rt) rt.textContent=f.tel.value.trim()||'—';
+      var ra=$('[data-r=ahora]'); if(ra){var n=new Date();ra.textContent=n.toLocaleDateString('es-ES',{day:'2-digit',month:'2-digit',year:'numeric'})+' '+n.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}
     }
     f.addEventListener('input',pinta); f.addEventListener('change',pinta); pinta();
     $('[data-enviar]').addEventListener('click',function(){
