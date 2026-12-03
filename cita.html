@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var V='1';fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){t=t.trim();if(t&&t!==V&&!sessionStorage.getItem('efv'+t)){sessionStorage.setItem('efv'+t,'1');fetch(location.href,{cache:'reload'}).then(function(){location.reload()})}}).catch(function(){})}catch(e){}})()</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedir cita · Clínica Esther Fernández</title>
+<meta name="description" content="Pide cita en la Clínica Esther Fernández. Elige servicio y franja y te confirmamos por WhatsApp.">
+<meta name="theme-color" content="#2e2d31">
+<meta property="og:title" content="Pedir cita · Clínica Esther Fernández">
+<meta property="og:description" content="Pide cita en la Clínica Esther Fernández. Elige servicio y franja y te confirmamos por WhatsApp.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body data-page="cita.html">
+<a class="saltar" href="#main">Saltar al contenido</a>
+<header class="cab">
+  <div class="cab-in">
+    <a class="marca" href="./?v=1" aria-label="Clínica Esther Fernández, inicio"><img src="img/logo-96.png" srcset="img/logo-96.png 1x, img/logo-192.png 2x" alt="" width="46" height="46"><span><b>Esther Fernández</b><small>Clínica de fisioterapia</small></span></a>
+    <button class="burger" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menú</span></button>
+    <nav id="menu" class="menu"><a href="./?v=1">Inicio</a><a href="fisioterapia.html?v=1">Fisioterapia</a><a href="clases.html?v=1">Pilates y yoga</a><a href="clinica.html?v=1">La clínica</a><a class="btn btn-oro menu-cita" href="cita.html?v=1" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Pedir cita</span></a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="ph">
+  <div class="cont"><h1>Pedir cita</h1><p>Cuéntanos qué necesitas y cuándo te viene bien. Te escribimos por WhatsApp para confirmar la hora.</p></div>
+</section>
+<section class="sec cita">
+  <div class="cont ct-g">
+    <form class="ct-f" data-cita novalidate>
+      <fieldset class="paso"><legend><b>1</b> ¿Qué necesitas?</legend>
+        <div class="opciones"><label class="op-s"><input type="radio" name="servicio" value="Fisioterapia · primera visita" data-k="valoracion" checked><span>Fisioterapia · primera visita</span></label><label class="op-s"><input type="radio" name="servicio" value="Fisioterapia · sesión de seguimiento" data-k="sesion"><span>Fisioterapia · sesión de seguimiento</span></label><label class="op-s"><input type="radio" name="servicio" value="Pilates terapéutico" data-k="pilates"><span>Pilates terapéutico</span></label><label class="op-s"><input type="radio" name="servicio" value="Yoga" data-k="yoga"><span>Yoga</span></label><label class="op-s"><input type="radio" name="servicio" value="Yoga prenatal" data-k="prenatal"><span>Yoga prenatal</span></label><label class="op-s"><input type="radio" name="servicio" value="Tarjeta regalo" data-k="regalo"><span>Tarjeta regalo</span></label></div>
+      </fieldset>
+      <fieldset class="paso" data-paso-motivo><legend><b>2</b> ¿Dónde te molesta? <small>Opcional</small></legend>
+        <div class="chips"><label class="chip"><input type="checkbox" name="motivo" value="Espalda" data-k="espalda"><span>Espalda</span></label><label class="chip"><input type="checkbox" name="motivo" value="Cuello" data-k="cuello"><span>Cuello</span></label><label class="chip"><input type="checkbox" name="motivo" value="Hombro" data-k="hombro"><span>Hombro</span></label><label class="chip"><input type="checkbox" name="motivo" value="Contracturas" data-k="contracturas"><span>Contracturas</span></label><label class="chip"><input type="checkbox" name="motivo" value="Rodilla" data-k="rodilla"><span>Rodilla</span></label><label class="chip"><input type="checkbox" name="motivo" value="Pie" data-k="pie"><span>Pie</span></label><label class="chip"><input type="checkbox" name="motivo" value="Lesión deportiva" data-k="deporte"><span>Lesión deportiva</span></label><label class="chip"><input type="checkbox" name="motivo" value="Otro" data-k="otro"><span>Otro</span></label></div>
+        <label class="campo">Cuéntanos un poco más <small>Opcional</small><textarea name="nota" rows="2" placeholder="Desde cuándo te duele, si es por una lesión…"></textarea></label>
+      </fieldset>
+      <fieldset class="paso"><legend><b>3</b> ¿Cuándo te viene bien?</legend>
+        <div class="dos">
+          <label class="campo">Día preferido<input type="date" name="dia" required></label>
+          <div class="campo"><span class="campo-l">Franja</span>
+            <div class="franjas"><label class="chip"><input type="radio" name="franja" value="Mañana (9:00 – 14:00)" checked><span>Mañana</span></label><label class="chip"><input type="radio" name="franja" value="Tarde (16:00 – 20:00)" data-tarde><span>Tarde</span></label></div>
+          </div>
+        </div>
+        <p class="ayuda" data-ayuda-dia>De lunes a jueves, mañana o tarde. Los viernes, solo por la mañana.</p>
+      </fieldset>
+      <fieldset class="paso"><legend><b>4</b> Tus datos</legend>
+        <div class="dos">
+          <label class="campo">Nombre<input name="nombre" autocomplete="name" required></label>
+          <label class="campo">Teléfono<input name="tel" type="tel" inputmode="tel" autocomplete="tel" required></label>
+        </div>
+      </fieldset>
+    </form>
+    <aside class="tarjeta" aria-label="Resumen de tu cita">
+      <div class="tj">
+        <div class="tj-h"><img src="img/logo-96.png" alt="" width="44" height="44"><div><p class="tj-n">Esther Fernández</p><p class="tj-s">Clínica de fisioterapia</p></div></div>
+        <p class="tj-k">Solicitud de cita</p>
+        <dl class="tj-d">
+          <div><dt>Servicio</dt><dd data-r="servicio">—</dd></div>
+          <div><dt>Motivo</dt><dd data-r="motivo">—</dd></div>
+          <div><dt>Día</dt><dd data-r="dia">Sin elegir</dd></div>
+          <div><dt>Franja</dt><dd data-r="franja">—</dd></div>
+          <div><dt>Nombre</dt><dd data-r="nombre">—</dd></div>
+        </dl>
+        <p class="tj-err" data-err role="alert" hidden></p>
+        <button class="btn btn-wa" type="button" data-enviar><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Enviar por WhatsApp</span></button>
+        <p class="tj-p">Te confirmamos la hora por WhatsApp. No pagas nada en la web: la sesión se paga en la clínica.</p>
+        <p class="tj-x">¿Prefieres llamar? <a href="tel:+34647667880">647 66 78 80</a></p>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="cont">
+    <div class="pie-top">
+      <p class="pie-lema" data-subraya>En buenas manos</p>
+      <a class="btn btn-oro" href="cita.html?v=1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Pedir cita</span></a>
+    </div>
+    <div class="pie-g">
+      <div><img class="pie-logo" src="img/logo-192.png" alt="" width="64" height="64"><p>Clínica de fisioterapia, pilates y yoga en Alcázar de San Juan.</p></div>
+      <div><h2>Dónde</h2><p><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Esther+Fern%C3%A1ndez/@39.3897444,-3.216023,17z/data=!4m6!3m5!1s0xd69af0549f0682d:0x4e6211e51aff241f!8m2!3d39.3897444!4d-3.216023" target="_blank" rel="noopener">C/ Fray Juan Cobo, 22<br>13600 Alcázar de San Juan</a></p></div>
+      <div><h2>Horario</h2><p>Lunes a jueves, 9:00 – 14:00 y 16:00 – 20:00<br>Viernes, 9:00 – 14:00</p></div>
+      <div><h2>Contacto</h2><p><a href="tel:+34647667880">647 66 78 80</a><br><a href="https://wa.me/34647667880" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.instagram.com/clinicaestherfernandez/" target="_blank" rel="noopener">Instagram</a></p></div>
+    </div>
+    <p class="pie-nota">Web de muestra · Las citas se confirman por WhatsApp o por teléfono y se pagan en la clínica.</p>
+  </div>
+</footer>
+<script src="app.js?v=1" defer></script>
+</body>
+</html>
