@@ -10,6 +10,21 @@
   var cab=$('.cab');
   if(cab){var sol=function(){cab.classList.toggle('sol',scrollY>24)};sol();addEventListener('scroll',sol,{passive:true})}
 
+  // aparición al hacer scroll
+  var rv=$$('[data-reveal]');
+  if('IntersectionObserver' in window){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io2.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -8% 0px'});rv.forEach(function(e){io2.observe(e)})}else rv.forEach(function(e){e.classList.add('visto')});
+
+  // parallax suave en las fotos grandes
+  var px=$$('[data-parallax]');
+  if(px.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var tick=false;function mueve(){px.forEach(function(el){var r=el.parentNode.getBoundingClientRect();var p=(r.top+r.height/2-innerHeight/2)/innerHeight;el.style.transform='translate3d(0,'+(p*-6).toFixed(2)+'%,0)'});tick=false}
+    addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(mueve)}},{passive:true});mueve();
+  }
+
+  // opiniones una a una
+  var vs=$$('.voz');
+  if(vs.length){var vi=0,vn=$('[data-voz-n]');$$('[data-voz]').forEach(function(bt){bt.addEventListener('click',function(){vs[vi].hidden=true;vi=(vi+(+bt.dataset.voz)+vs.length)%vs.length;vs[vi].hidden=false;vn.textContent=vi+1})})}
+
   // ¿Qué te pasa? (pestañas)
   $$('.zonas').forEach(function(z){
     var tabs=$$('.z-tab',z);
