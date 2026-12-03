@@ -929,3 +929,32 @@ body{background:var(--grano),var(--fondo);color:var(--tinta)}
 .rec-tot{font-weight:600;font-size:.92rem}
 .rec-barras{height:46px;margin:14px 18px 8px;background:repeating-linear-gradient(90deg,#2b2b2b 0 2px,transparent 2px 4px,#2b2b2b 4px 5px,transparent 5px 8px,#2b2b2b 8px 11px,transparent 11px 12px,#2b2b2b 12px 13px,transparent 13px 16px)}
 @media (prefers-reduced-motion:no-preference){.rec-papel [data-r]{transition:background-color .6s}.rec-papel [data-r].nuevo{background:#efe7c9}}
+
+/* ===== contacto destacado (la clínica) ===== */
+.contacta{padding:44px 0;background:radial-gradient(600px 300px at 100% 0,rgba(255,255,255,.14),transparent 70%),var(--grano),linear-gradient(160deg,#5f7a65,#3f5546);color:#fff}
+.contacta h2{color:#fff;margin-bottom:18px}
+.ca-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ca{display:flex;align-items:center;gap:14px;padding:20px;border-radius:22px;text-decoration:none;color:#fff;background:rgba(255,255,255,.1);backdrop-filter:blur(12px);box-shadow:inset 0 1px 1px rgba(255,255,255,.35),0 0 0 1px rgba(255,255,255,.14),0 20px 40px -26px rgba(0,0,0,.6);transition:background-color .25s,transform .25s var(--ease)}
+.ca:hover{background:rgba(255,255,255,.2);transform:translateY(-3px)}
+.ca-i{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:#fffdf9;color:var(--salvia-osc)}
+.ca-i svg{width:26px;height:26px}
+.ca-wa .ca-i{background:#25a55f;color:#fff}
+.ca-t{flex:1;min-width:0}
+.ca-t b{display:block;font:400 1.4rem/1.15 var(--serif)}
+.ca-t small{display:block;font-size:.86rem;color:rgba(255,255,255,.75);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ca-f{flex:none;opacity:.7}
+.ca-cita{margin-top:18px;background:#fffdf9;color:var(--salvia-osc);min-height:54px;padding:0 28px;font-size:1.05rem}
+.ca-cita:hover{background:#fff}
+@media (max-width:980px){.ca-g{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.ca-g{grid-template-columns:1fr}.contacta{padding:32px 0}}
+.contacta{padding:52px 0}
+.contacta .cont{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:20px 40px;align-items:center}
+.contacta h2{margin:0;font-size:clamp(2.2rem,4vw,3.4rem);line-height:1.05}
+.ca-g{grid-template-columns:1fr 1fr;grid-row:span 2}
+.ca{padding:22px 24px}
+.ca-i{width:60px;height:60px}
+.ca-t b{font-size:1.7rem}
+.ca-t small{white-space:normal;font-size:.92rem}
+.ca-cita{margin-top:0;justify-self:start;grid-column:1}
+@media (max-width:980px){.contacta .cont{grid-template-columns:1fr}.ca-g{grid-row:auto}.ca-cita{grid-row:3}}
+@media (max-width:560px){.ca-g{grid-template-columns:1fr}.ca-t b{font-size:1.4rem}}
