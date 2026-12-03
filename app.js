@@ -84,6 +84,14 @@
     addEventListener('scroll',function(){if(!et2){et2=true;requestAnimationFrame(escMueve)}},{passive:true});escMueve();
   }
 
+  // galería que se desliza con el scroll
+  var ds=$('[data-desliza]');
+  if(ds&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var dt=false;function dsMueve(){dt=false;var r=ds.getBoundingClientRect(),p=(innerHeight-r.top)/(innerHeight+r.height);p=Math.min(1,Math.max(0,p));
+      var max=Math.max(0,ds.scrollWidth-innerWidth+40);ds.style.transform='translate3d('+(-max*p).toFixed(1)+'px,0,0)'}
+    addEventListener('scroll',function(){if(!dt){dt=true;requestAnimationFrame(dsMueve)}},{passive:true});dsMueve();
+  }
+
   // cifras que cuentan
   var cs=$$('[data-cuenta]');
   if(cs.length&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
