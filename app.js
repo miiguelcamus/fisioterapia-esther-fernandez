@@ -6,6 +6,10 @@
   var b=$('.burger'), m=$('#menu');
   if(b) b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!a));m.classList.toggle('abierto',!a)});
 
+  // cabecera de cristal al hacer scroll
+  var cab=$('.cab');
+  if(cab){var sol=function(){cab.classList.toggle('sol',scrollY>24)};sol();addEventListener('scroll',sol,{passive:true})}
+
   // ¿Qué te pasa? (pestañas)
   $$('.zonas').forEach(function(z){
     var tabs=$$('.z-tab',z);
