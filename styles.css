@@ -820,3 +820,88 @@ body{background:var(--grano),var(--fondo);color:var(--tinta)}
   .ds-f{height:300px}
   .mani-corta{height:150vh}
 }
+
+/* ===== v11: ticket de cita y todo más compacto ===== */
+.tarjeta{position:sticky;top:96px}
+.tk2{position:relative;color:var(--tinta);filter:drop-shadow(0 26px 34px rgba(47,59,52,.28)) drop-shadow(0 2px 3px rgba(47,59,52,.15));transform:rotate(-1.2deg);transition:transform .4s var(--ease)}
+.tk2:hover{transform:rotate(0)}
+.tk2-top,.tk2-pie{position:relative;background:var(--grano),linear-gradient(170deg,#fffdf9,#f5efe4)}
+.tk2-top{padding:22px 24px 20px;border-radius:22px 22px 0 0;
+  -webkit-mask:radial-gradient(circle 14px at 0 100%,transparent 13.5px,#000 14px) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 100%,transparent 13.5px,#000 14px) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 14px at 0 100%,transparent 13.5px,#000 14px) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 100%,transparent 13.5px,#000 14px) right/51% 100% no-repeat}
+.tk2-pie{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 24px 22px;border-radius:0 0 22px 22px;
+  -webkit-mask:radial-gradient(circle 14px at 0 0,transparent 13.5px,#000 14px) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 0,transparent 13.5px,#000 14px) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 14px at 0 0,transparent 13.5px,#000 14px) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 0,transparent 13.5px,#000 14px) right/51% 100% no-repeat}
+.tk2-corte{height:2px;margin:0 22px;background:repeating-linear-gradient(90deg,#cdbfa6 0 8px,transparent 8px 14px);position:relative;z-index:1;margin-top:-1px;margin-bottom:-1px}
+.tk2-h{display:flex;align-items:center;gap:10px}
+.tk2-h img{width:40px;height:40px}
+.tk2-n{font:400 1.25rem/1 var(--serif);margin:0;color:var(--musgo)}
+.tk2-s{margin:3px 0 0;font-size:.78rem;font-weight:600;color:var(--salvia-osc)}
+.tk2-k{margin:16px 0 10px;font-size:.78rem;font-weight:700;letter-spacing:.04em;color:var(--gris)}
+.tk2-fecha{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:14px;border-radius:16px;background:linear-gradient(160deg,#5f7a65,#425849);color:#fff}
+.tk2-dia{display:grid;justify-items:center;min-width:76px;padding:8px 6px;border-radius:12px;background:rgba(255,255,255,.12);box-shadow:inset 0 1px 1px rgba(255,255,255,.3)}
+.tk2-dia span{font-size:.72rem;font-weight:700;text-transform:capitalize;color:#e7efe3}
+.tk2-dia b{font:400 2.6rem/1 var(--serif);margin:2px 0;font-variant-numeric:tabular-nums}
+.tk2-que small{display:block;font-size:.72rem;font-weight:700;color:#cfdcca}
+.tk2-que p{margin:2px 0 8px;font:400 1.2rem/1.2 var(--serif)}
+.tk2-franja{display:inline-block;padding:4px 12px;border-radius:999px;background:#fffdf9;color:var(--salvia-osc);font-size:.8rem;font-weight:700}
+.tk2-d{margin:12px 0 0}
+.tk2-d div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dotted #d9cfbd;font-size:.93rem}
+.tk2-d div:last-child{border-bottom:0}
+.tk2-d dt{color:var(--gris)}
+.tk2-d dd{margin:0;font-weight:600;text-align:right}
+.tk2-pie small{display:block;font-size:.72rem;font-weight:700;color:var(--gris)}
+.tk2-pie p{margin:2px 0 0;font-size:.9rem;line-height:1.35}
+.tk2-sello{flex:none;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;border:2px dashed rgba(127,150,130,.6);transform:rotate(-12deg)}
+.tk2-sello img{width:36px;height:36px;opacity:.85}
+.tarjeta .btn-wa{margin-top:18px}
+.tarjeta .tj-p{color:var(--gris);text-align:center;font-size:.9rem;margin:12px 0 4px}
+.tarjeta .tj-x{color:var(--gris);text-align:center;font-size:.88rem}
+.tarjeta .tj-x a{color:var(--salvia-osc);font-weight:600}
+.tarjeta .tj-err{margin-top:14px}
+
+/* más compacto */
+.voces{padding:34px 0}
+.voces-corta{padding:30px 0}
+.voz p{font-size:clamp(1.3rem,2.2vw,1.85rem);margin-bottom:10px}
+.voces-k{margin-bottom:12px}
+.voces-b{margin-top:16px}
+.voces-b button{width:42px;height:42px}
+.cifras{padding:28px 0}
+.cf b{font-size:clamp(2.4rem,4.2vw,3.6rem)}
+.cf span{margin-top:4px}
+.regalo2{padding:40px 0}
+.rg2-f{aspect-ratio:16/9}
+.rg2-t h2{font-size:clamp(2rem,3.6vw,3.2rem)}
+.banda{padding:40px 0}
+.banda-f{height:380px}
+.banda-l li{padding:8px 0;font-size:1.35rem}
+.sec{padding:32px 0}
+.que .zf{min-height:340px}
+.zf-t{padding:24px 28px}
+.mani{height:180vh}
+.mani-corta{height:150vh}
+.escena{height:calc(var(--n,5) * 65vh + 100vh)}
+.st-c{min-height:min(52vh,430px);margin-bottom:18px}
+.st-t{padding:32px 36px}
+.stack{padding:12px 0 36px}
+.sec-k{padding:30px 0 4px}
+.desliza{padding:30px 0}
+.ds-f{height:min(44vh,360px)}
+.hp{min-height:min(62vh,560px);padding:110px 0 36px}
+.hp-corta{min-height:min(40vh,360px)}
+.h2o{min-height:min(84vh,720px);padding:110px 0 44px}
+.cinta{padding:14px 0}
+.cinta span{font-size:clamp(1.5rem,2.8vw,2.4rem)}
+.pie{padding:26px 0 16px}
+.pie-lema{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+@media (max-width:980px){
+  .tarjeta{position:static}
+  .tk2{transform:none}
+  .voces,.regalo2,.banda{padding:28px 0}
+  .banda-f{height:300px}
+  .mani{height:150vh}.mani-corta{height:130vh}
+  .escena{height:calc(var(--n,5) * 55vh + 100vh)}
+  .st-f{height:190px}
+  .st-t{padding:20px}
+}
